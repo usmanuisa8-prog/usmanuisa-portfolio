@@ -60,7 +60,15 @@
 
 <meta
     property="og:image"
-    content="https://usmanuisa.vercel.app/assets/images/profile/usmanu-isa.jpg">
+    content="https://usmanuisa.vercel.app/assets/images/og.jpg">
+
+<meta
+    property="og:image:width"
+    content="1200">
+
+<meta
+    property="og:image:height"
+    content="630">
 
 
 <!-- ==========================
@@ -71,24 +79,6 @@
     rel="icon"
     type="image/png"
     href="assets/images/favicon/favicon.png">
-
-
-<!-- ==========================
-     GOOGLE FONTS
-========================== -->
-
-<link
-    rel="preconnect"
-    href="https://fonts.googleapis.com">
-
-<link
-    rel="preconnect"
-    href="https://fonts.gstatic.com"
-    crossorigin>
-
-<link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
-    rel="stylesheet">
 
 
 <!-- ==========================
@@ -124,27 +114,25 @@
     href="assets/css/responsive.css">
 
 
-<!-- ==========================
-     BOOTSTRAP ICONS
-========================== -->
-
-<link
-    rel="stylesheet"
-    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-
-
-<!-- ==========================
-     PERFORMANCE
-========================== -->
-
-<link
-    rel="preload"
-    as="image"
-    href="assets/images/profile/usmanu-isa.WebP"
-    fetchpriority="high">
-
 </head>
 <body>
+<script>
+try{if(localStorage.getItem("theme")==="dark")document.body.classList.add("dark-mode")}catch(e){}
+</script>
+<svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><symbol id="i-moon-fill" viewBox="0 0 16 16"><path d="M6 .278a.77.77 0 0 1 .08.858 7.2 7.2 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277q.792-.001 1.533-.16a.79.79 0 0 1 .81.316.73.73 0 0 1-.031.893A8.35 8.35 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.75.75 0 0 1 6 .278"/></symbol><symbol id="i-sun-fill" viewBox="0 0 16 16"><path d="M8 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8M8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0m0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13m8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5M3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8m10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0m-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0m9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707M4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708"/></symbol><symbol id="i-github" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/></symbol><symbol id="i-linkedin" viewBox="0 0 16 16"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/></symbol><symbol id="i-youtube" viewBox="0 0 16 16"><path d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.01 2.01 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.01 2.01 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31 31 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.01 2.01 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A100 100 0 0 1 7.858 2zM6.4 5.209v4.818l4.157-2.408z"/></symbol><symbol id="i-envelope" viewBox="0 0 16 16"><path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z"/></symbol><symbol id="i-code-slash" viewBox="0 0 16 16"><path d="M10.478 1.647a.5.5 0 1 0-.956-.294l-4 13a.5.5 0 0 0 .956.294zM4.854 4.146a.5.5 0 0 1 0 .708L1.707 8l3.147 3.146a.5.5 0 0 1-.708.708l-3.5-3.5a.5.5 0 0 1 0-.708l3.5-3.5a.5.5 0 0 1 .708 0m6.292 0a.5.5 0 0 0 0 .708L14.293 8l-3.147 3.146a.5.5 0 0 0 .708.708l3.5-3.5a.5.5 0 0 0 0-.708l-3.5-3.5a.5.5 0 0 0-.708 0"/></symbol><symbol id="i-globe2" viewBox="0 0 16 16"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m7.5-6.923c-.67.204-1.335.82-1.887 1.855q-.215.403-.395.872c.705.157 1.472.257 2.282.287zM4.249 3.539q.214-.577.481-1.078a7 7 0 0 1 .597-.933A7 7 0 0 0 3.051 3.05q.544.277 1.198.49zM3.509 7.5c.036-1.07.188-2.087.436-3.008a9 9 0 0 1-1.565-.667A6.96 6.96 0 0 0 1.018 7.5zm1.4-2.741a12.3 12.3 0 0 0-.4 2.741H7.5V5.091c-.91-.03-1.783-.145-2.591-.332M8.5 5.09V7.5h2.99a12.3 12.3 0 0 0-.399-2.741c-.808.187-1.681.301-2.591.332zM4.51 8.5c.035.987.176 1.914.399 2.741A13.6 13.6 0 0 1 7.5 10.91V8.5zm3.99 0v2.409c.91.03 1.783.145 2.591.332.223-.827.364-1.754.4-2.741zm-3.282 3.696q.18.469.395.872c.552 1.035 1.218 1.65 1.887 1.855V11.91c-.81.03-1.577.13-2.282.287zm.11 2.276a7 7 0 0 1-.598-.933 9 9 0 0 1-.481-1.079 8.4 8.4 0 0 0-1.198.49 7 7 0 0 0 2.276 1.522zm-1.383-2.964A13.4 13.4 0 0 1 3.508 8.5h-2.49a6.96 6.96 0 0 0 1.362 3.675c.47-.258.995-.482 1.565-.667m6.728 2.964a7 7 0 0 0 2.275-1.521 8.4 8.4 0 0 0-1.197-.49 9 9 0 0 1-.481 1.078 7 7 0 0 1-.597.933M8.5 11.909v3.014c.67-.204 1.335-.82 1.887-1.855q.216-.403.395-.872A12.6 12.6 0 0 0 8.5 11.91zm3.555-.401c.57.185 1.095.409 1.565.667A6.96 6.96 0 0 0 14.982 8.5h-2.49a13.4 13.4 0 0 1-.437 3.008M14.982 7.5a6.96 6.96 0 0 0-1.362-3.675c-.47.258-.995.482-1.565.667.248.92.4 1.938.437 3.008zM11.27 2.461q.266.502.482 1.078a8.4 8.4 0 0 0 1.196-.49 7 7 0 0 0-2.275-1.52c.218.283.418.597.597.932m-.488 1.343a8 8 0 0 0-.395-.872C9.835 1.897 9.17 1.282 8.5 1.077V4.09c.81-.03 1.577-.13 2.282-.287z"/></symbol><symbol id="i-server" viewBox="0 0 16 16"><path d="M1.333 2.667C1.333 1.194 4.318 0 8 0s6.667 1.194 6.667 2.667V4c0 1.473-2.985 2.667-6.667 2.667S1.333 5.473 1.333 4z"/>
+  <path d="M1.333 6.334v3C1.333 10.805 4.318 12 8 12s6.667-1.194 6.667-2.667V6.334a6.5 6.5 0 0 1-1.458.79C11.81 7.684 9.967 8 8 8s-3.809-.317-5.208-.876a6.5 6.5 0 0 1-1.458-.79z"/>
+  <path d="M14.667 11.668a6.5 6.5 0 0 1-1.458.789c-1.4.56-3.242.876-5.21.876-1.966 0-3.809-.316-5.208-.876a6.5 6.5 0 0 1-1.458-.79v1.666C1.333 14.806 4.318 16 8 16s6.667-1.194 6.667-2.667z"/></symbol><symbol id="i-phone" viewBox="0 0 16 16"><path d="M11 1a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1zM5 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2z"/>
+  <path d="M8 14a1 1 0 1 0 0-2 1 1 0 0 0 0 2"/></symbol><symbol id="i-database" viewBox="0 0 16 16"><path d="M4.318 2.687C5.234 2.271 6.536 2 8 2s2.766.27 3.682.687C12.644 3.125 13 3.627 13 4c0 .374-.356.875-1.318 1.313C10.766 5.729 9.464 6 8 6s-2.766-.27-3.682-.687C3.356 4.875 3 4.373 3 4c0-.374.356-.875 1.318-1.313M13 5.698V7c0 .374-.356.875-1.318 1.313C10.766 8.729 9.464 9 8 9s-2.766-.27-3.682-.687C3.356 7.875 3 7.373 3 7V5.698c.271.202.58.378.904.525C4.978 6.711 6.427 7 8 7s3.022-.289 4.096-.777A5 5 0 0 0 13 5.698M14 4c0-1.007-.875-1.755-1.904-2.223C11.022 1.289 9.573 1 8 1s-3.022.289-4.096.777C2.875 2.245 2 2.993 2 4v9c0 1.007.875 1.755 1.904 2.223C4.978 15.71 6.427 16 8 16s3.022-.289 4.096-.777C13.125 14.755 14 14.007 14 13zm-1 4.698V10c0 .374-.356.875-1.318 1.313C10.766 11.729 9.464 12 8 12s-2.766-.27-3.682-.687C3.356 10.875 3 10.373 3 10V8.698c.271.202.58.378.904.525C4.978 9.71 6.427 10 8 10s3.022-.289 4.096-.777A5 5 0 0 0 13 8.698m0 3V13c0 .374-.356.875-1.318 1.313C10.766 14.729 9.464 15 8 15s-2.766-.27-3.682-.687C3.356 13.875 3 13.373 3 13v-1.302c.271.202.58.378.904.525C4.978 12.71 6.427 13 8 13s3.022-.289 4.096-.777c.324-.147.633-.323.904-.525"/></symbol><symbol id="i-cpu" viewBox="0 0 16 16"><path d="M5 0a.5.5 0 0 1 .5.5V2h1V.5a.5.5 0 0 1 1 0V2h1V.5a.5.5 0 0 1 1 0V2h1V.5a.5.5 0 0 1 1 0V2A2.5 2.5 0 0 1 14 4.5h1.5a.5.5 0 0 1 0 1H14v1h1.5a.5.5 0 0 1 0 1H14v1h1.5a.5.5 0 0 1 0 1H14v1h1.5a.5.5 0 0 1 0 1H14a2.5 2.5 0 0 1-2.5 2.5v1.5a.5.5 0 0 1-1 0V14h-1v1.5a.5.5 0 0 1-1 0V14h-1v1.5a.5.5 0 0 1-1 0V14h-1v1.5a.5.5 0 0 1-1 0V14A2.5 2.5 0 0 1 2 11.5H.5a.5.5 0 0 1 0-1H2v-1H.5a.5.5 0 0 1 0-1H2v-1H.5a.5.5 0 0 1 0-1H2v-1H.5a.5.5 0 0 1 0-1H2A2.5 2.5 0 0 1 4.5 2V.5A.5.5 0 0 1 5 0m-.5 3A1.5 1.5 0 0 0 3 4.5v7A1.5 1.5 0 0 0 4.5 13h7a1.5 1.5 0 0 0 1.5-1.5v-7A1.5 1.5 0 0 0 11.5 3zM5 6.5A1.5 1.5 0 0 1 6.5 5h3A1.5 1.5 0 0 1 11 6.5v3A1.5 1.5 0 0 1 9.5 11h-3A1.5 1.5 0 0 1 5 9.5zM6.5 6a.5.5 0 0 0-.5.5v3a.5.5 0 0 0 .5.5h3a.5.5 0 0 0 .5-.5v-3a.5.5 0 0 0-.5-.5z"/></symbol><symbol id="i-mortarboard-fill" viewBox="0 0 16 16"><path d="M8.211 2.047a.5.5 0 0 0-.422 0l-7.5 3.5a.5.5 0 0 0 .025.917l7.5 3a.5.5 0 0 0 .372 0L14 7.14V13a1 1 0 0 0-1 1v2h3v-2a1 1 0 0 0-1-1V6.739l.686-.275a.5.5 0 0 0 .025-.917z"/>
+  <path d="M4.176 9.032a.5.5 0 0 0-.656.327l-.5 1.7a.5.5 0 0 0 .294.605l4.5 1.8a.5.5 0 0 0 .372 0l4.5-1.8a.5.5 0 0 0 .294-.605l-.5-1.7a.5.5 0 0 0-.656-.327L8 10.466z"/></symbol><symbol id="i-briefcase-fill" viewBox="0 0 16 16"><path d="M6.5 1A1.5 1.5 0 0 0 5 2.5V3H1.5A1.5 1.5 0 0 0 0 4.5v1.384l7.614 2.03a1.5 1.5 0 0 0 .772 0L16 5.884V4.5A1.5 1.5 0 0 0 14.5 3H11v-.5A1.5 1.5 0 0 0 9.5 1zm0 1h3a.5.5 0 0 1 .5.5V3H6v-.5a.5.5 0 0 1 .5-.5"/>
+  <path d="M0 12.5A1.5 1.5 0 0 0 1.5 14h13a1.5 1.5 0 0 0 1.5-1.5V6.85L8.129 8.947a.5.5 0 0 1-.258 0L0 6.85z"/></symbol><symbol id="i-code-square" viewBox="0 0 16 16"><path d="M14 1a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1zM2 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2z"/>
+  <path d="M6.854 4.646a.5.5 0 0 1 0 .708L4.207 8l2.647 2.646a.5.5 0 0 1-.708.708l-3-3a.5.5 0 0 1 0-.708l3-3a.5.5 0 0 1 .708 0m2.292 0a.5.5 0 0 0 0 .708L11.793 8l-2.647 2.646a.5.5 0 0 0 .708.708l3-3a.5.5 0 0 0 0-.708l-3-3a.5.5 0 0 0-.708 0"/></symbol><symbol id="i-lightbulb-fill" viewBox="0 0 16 16"><path d="M2 6a6 6 0 1 1 10.174 4.31c-.203.196-.359.4-.453.619l-.762 1.769A.5.5 0 0 1 10.5 13h-5a.5.5 0 0 1-.46-.302l-.761-1.77a2 2 0 0 0-.453-.618A5.98 5.98 0 0 1 2 6m3 8.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1l-.224.447a1 1 0 0 1-.894.553H6.618a1 1 0 0 1-.894-.553L5.5 15a.5.5 0 0 1-.5-.5"/></symbol><symbol id="i-cup-hot-fill" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M.5 6a.5.5 0 0 0-.488.608l1.652 7.434A2.5 2.5 0 0 0 4.104 16h5.792a2.5 2.5 0 0 0 2.44-1.958l.131-.59a3 3 0 0 0 1.3-5.854l.221-.99A.5.5 0 0 0 13.5 6zM13 12.5a2 2 0 0 1-.316-.025l.867-3.898A2.001 2.001 0 0 1 13 12.5"/>
+  <path d="m4.4.8-.003.004-.014.019a4 4 0 0 0-.204.31 2 2 0 0 0-.141.267c-.026.06-.034.092-.037.103v.004a.6.6 0 0 0 .091.248c.075.133.178.272.308.445l.01.012c.118.158.26.347.37.543.112.2.22.455.22.745 0 .188-.065.368-.119.494a3 3 0 0 1-.202.388 5 5 0 0 1-.253.382l-.018.025-.005.008-.002.002A.5.5 0 0 1 3.6 4.2l.003-.004.014-.019a4 4 0 0 0 .204-.31 2 2 0 0 0 .141-.267c.026-.06.034-.092.037-.103a.6.6 0 0 0-.09-.252A4 4 0 0 0 3.6 2.8l-.01-.012a5 5 0 0 1-.37-.543A1.53 1.53 0 0 1 3 1.5c0-.188.065-.368.119-.494.059-.138.134-.274.202-.388a6 6 0 0 1 .253-.382l.025-.035A.5.5 0 0 1 4.4.8m3 0-.003.004-.014.019a4 4 0 0 0-.204.31 2 2 0 0 0-.141.267c-.026.06-.034.092-.037.103v.004a.6.6 0 0 0 .091.248c.075.133.178.272.308.445l.01.012c.118.158.26.347.37.543.112.2.22.455.22.745 0 .188-.065.368-.119.494a3 3 0 0 1-.202.388 5 5 0 0 1-.253.382l-.018.025-.005.008-.002.002A.5.5 0 0 1 6.6 4.2l.003-.004.014-.019a4 4 0 0 0 .204-.31 2 2 0 0 0 .141-.267c.026-.06.034-.092.037-.103a.6.6 0 0 0-.09-.252A4 4 0 0 0 6.6 2.8l-.01-.012a5 5 0 0 1-.37-.543A1.53 1.53 0 0 1 6 1.5c0-.188.065-.368.119-.494.059-.138.134-.274.202-.388a6 6 0 0 1 .253-.382l.025-.035A.5.5 0 0 1 7.4.8m3 0-.003.004-.014.019a4 4 0 0 0-.204.31 2 2 0 0 0-.141.267c-.026.06-.034.092-.037.103v.004a.6.6 0 0 0 .091.248c.075.133.178.272.308.445l.01.012c.118.158.26.347.37.543.112.2.22.455.22.745 0 .188-.065.368-.119.494a3 3 0 0 1-.202.388 5 5 0 0 1-.252.382l-.019.025-.005.008-.002.002A.5.5 0 0 1 9.6 4.2l.003-.004.014-.019a4 4 0 0 0 .204-.31 2 2 0 0 0 .141-.267c.026-.06.034-.092.037-.103a.6.6 0 0 0-.09-.252A4 4 0 0 0 9.6 2.8l-.01-.012a5 5 0 0 1-.37-.543A1.53 1.53 0 0 1 9 1.5c0-.188.065-.368.119-.494.059-.138.134-.274.202-.388a6 6 0 0 1 .253-.382l.025-.035A.5.5 0 0 1 10.4.8"/></symbol><symbol id="i-phone-fill" viewBox="0 0 16 16"><path d="M3 2a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zm6 11a1 1 0 1 0-2 0 1 1 0 0 0 2 0"/></symbol><symbol id="i-globe" viewBox="0 0 16 16"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m7.5-6.923c-.67.204-1.335.82-1.887 1.855A8 8 0 0 0 5.145 4H7.5zM4.09 4a9.3 9.3 0 0 1 .64-1.539 7 7 0 0 1 .597-.933A7.03 7.03 0 0 0 2.255 4zm-.582 3.5c.03-.877.138-1.718.312-2.5H1.674a7 7 0 0 0-.656 2.5zM4.847 5a12.5 12.5 0 0 0-.338 2.5H7.5V5zM8.5 5v2.5h2.99a12.5 12.5 0 0 0-.337-2.5zM4.51 8.5a12.5 12.5 0 0 0 .337 2.5H7.5V8.5zm3.99 0V11h2.653c.187-.765.306-1.608.338-2.5zM5.145 12q.208.58.468 1.068c.552 1.035 1.218 1.65 1.887 1.855V12zm.182 2.472a7 7 0 0 1-.597-.933A9.3 9.3 0 0 1 4.09 12H2.255a7 7 0 0 0 3.072 2.472M3.82 11a13.7 13.7 0 0 1-.312-2.5h-2.49c.062.89.291 1.733.656 2.5zm6.853 3.472A7 7 0 0 0 13.745 12H11.91a9.3 9.3 0 0 1-.64 1.539 7 7 0 0 1-.597.933M8.5 12v2.923c.67-.204 1.335-.82 1.887-1.855q.26-.487.468-1.068zm3.68-1h2.146c.365-.767.594-1.61.656-2.5h-2.49a13.7 13.7 0 0 1-.312 2.5m2.802-3.5a7 7 0 0 0-.656-2.5H12.18c.174.782.282 1.623.312 2.5zM11.27 2.461c.247.464.462.98.64 1.539h1.835a7 7 0 0 0-3.072-2.472c.218.284.418.598.597.933M10.855 4a8 8 0 0 0-.468-1.068C9.835 1.897 9.17 1.282 8.5 1.077V4z"/></symbol><symbol id="i-database-fill" viewBox="0 0 16 16"><path d="M3.904 1.777C4.978 1.289 6.427 1 8 1s3.022.289 4.096.777C13.125 2.245 14 2.993 14 4s-.875 1.755-1.904 2.223C11.022 6.711 9.573 7 8 7s-3.022-.289-4.096-.777C2.875 5.755 2 5.007 2 4s.875-1.755 1.904-2.223"/>
+  <path d="M2 6.161V7c0 1.007.875 1.755 1.904 2.223C4.978 9.71 6.427 10 8 10s3.022-.289 4.096-.777C13.125 8.755 14 8.007 14 7v-.839c-.457.432-1.004.751-1.49.972C11.278 7.693 9.682 8 8 8s-3.278-.307-4.51-.867c-.486-.22-1.033-.54-1.49-.972"/>
+  <path d="M2 9.161V10c0 1.007.875 1.755 1.904 2.223C4.978 12.711 6.427 13 8 13s3.022-.289 4.096-.777C13.125 11.755 14 11.007 14 10v-.839c-.457.432-1.004.751-1.49.972-1.232.56-2.828.867-4.51.867s-3.278-.307-4.51-.867c-.486-.22-1.033-.54-1.49-.972"/>
+  <path d="M2 12.161V13c0 1.007.875 1.755 1.904 2.223C4.978 15.711 6.427 16 8 16s3.022-.289 4.096-.777C13.125 14.755 14 14.007 14 13v-.839c-.457.432-1.004.751-1.49.972-1.232.56-2.828.867-4.51.867s-3.278-.307-4.51-.867c-.486-.22-1.033-.54-1.49-.972"/></symbol><symbol id="i-router-fill" viewBox="0 0 16 16"><path d="M5.525 3.025a3.5 3.5 0 0 1 4.95 0 .5.5 0 1 0 .707-.707 4.5 4.5 0 0 0-6.364 0 .5.5 0 0 0 .707.707"/>
+  <path d="M6.94 4.44a1.5 1.5 0 0 1 2.12 0 .5.5 0 0 0 .708-.708 2.5 2.5 0 0 0-3.536 0 .5.5 0 0 0 .707.707Z"/>
+  <path d="M2.974 2.342a.5.5 0 1 0-.948.316L3.806 8H1.5A1.5 1.5 0 0 0 0 9.5v2A1.5 1.5 0 0 0 1.5 13H2a.5.5 0 0 0 .5.5h2A.5.5 0 0 0 5 13h6a.5.5 0 0 0 .5.5h2a.5.5 0 0 0 .5-.5h.5a1.5 1.5 0 0 0 1.5-1.5v-2A1.5 1.5 0 0 0 14.5 8h-2.306l1.78-5.342a.5.5 0 1 0-.948-.316L11.14 8H4.86zM2.5 11a.5.5 0 1 1 0-1 .5.5 0 0 1 0 1m4.5-.5a.5.5 0 1 1 1 0 .5.5 0 0 1-1 0m2.5.5a.5.5 0 1 1 0-1 .5.5 0 0 1 0 1m1.5-.5a.5.5 0 1 1 1 0 .5.5 0 0 1-1 0m2 0a.5.5 0 1 1 1 0 .5.5 0 0 1-1 0"/>
+  <path d="M8.5 5.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0"/></symbol><symbol id="i-envelope-fill" viewBox="0 0 16 16"><path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414zM0 4.697v7.104l5.803-3.558zM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586zm3.436-.586L16 11.801V4.697z"/></symbol><symbol id="i-telephone-fill" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z"/></symbol><symbol id="i-geo-alt-fill" viewBox="0 0 16 16"><path d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10m0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6"/></symbol><symbol id="i-whatsapp" viewBox="0 0 16 16"><path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/></symbol><symbol id="i-arrow-up" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M8 15a.5.5 0 0 0 .5-.5V2.707l3.146 3.147a.5.5 0 0 0 .708-.708l-4-4a.5.5 0 0 0-.708 0l-4 4a.5.5 0 1 0 .708.708L7.5 2.707V14.5a.5.5 0 0 0 .5.5"/></symbol></svg>
     <!-- Loading Screen -->
 
 <div class="loader">
@@ -158,22 +146,14 @@
     <nav class="navbar">
 
         <a href="#home" class="logo">
-
-    <div class="logo-circle">UI</div>
-
-    <div class="logo-text">
-
-        <span class="name">
-            Isa The King
-        </span>
-
-        <span class="title">
-            Software Engineer
-        </span>
-
-    </div>
-
-</a>
+            <img
+                src="assets/images/logo.webp"
+                width="418"
+                height="323"
+                alt="Isa The King Digital Solutions"
+                decoding="async"
+                fetchpriority="high">
+        </a>
 
         <ul class="nav-menu">
             <li><a href="#home" class="active">Home</a></li>
@@ -190,12 +170,13 @@
             <span class="bar"></span>
             <span class="bar"></span>
         </div>
-<button 
+<button
 id="theme-toggle"
-class="theme-toggle">
-
-<i class="bi bi-moon-fill"></i>
-
+class="theme-toggle"
+type="button"
+aria-label="Toggle color theme">
+<svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon-fill"></use></svg>
+<svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun-fill"></use></svg>
 </button>
     </nav>
 
@@ -281,7 +262,7 @@ class="theme-toggle">
             <a href="https://github.com/usmanuisa8-prog"
                target="_blank">
 
-                <i class="fab fa-github"></i>
+                <svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>
                 GitHub
 
             </a>
@@ -291,7 +272,7 @@ class="theme-toggle">
             <a href="https://linkedin.com/in/usmanu-isa"
                target="_blank">
 
-                <i class="fab fa-linkedin"></i>
+                <svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg>
                 LinkedIn
 
             </a>
@@ -301,7 +282,7 @@ class="theme-toggle">
             <a href="https://www.youtube.com/@LightOfImanDailyOfficial"
                target="_blank">
 
-                <i class="fab fa-youtube"></i>
+                <svg class="icon" aria-hidden="true"><use href="#i-youtube"></use></svg>
                 YouTube
 
             </a>
@@ -310,7 +291,7 @@ class="theme-toggle">
 
             <a href="mailto:usmanuisa8@gmail.com">
 
-                <i class="fas fa-envelope"></i>
+                <svg class="icon" aria-hidden="true"><use href="#i-envelope"></use></svg>
                 Email
 
             </a>
@@ -340,10 +321,29 @@ class="theme-toggle">
 
         <div class="image-wrapper">
 
-            <img
-            src="assets/images/profile/usmanu-isa.WebP"
-            alt="Usmanu Isa Software Engineer">
-
+            <div class="eng-scene" role="img" aria-label="Computer engineering animation">
+                <svg class="eng-svg" viewBox="0 0 200 200" aria-hidden="true">
+                    <g fill="none" stroke="#93c5fd" stroke-width="1.2">
+                        <circle cx="100" cy="100" r="78" opacity=".35"/>
+                        <circle cx="100" cy="100" r="56" opacity=".55"/>
+                        <path d="M100 22v22M100 156v22M22 100h22M156 100h22"/>
+                        <path d="M45 45l16 16M155 45l-16 16M45 155l16-16M155 155l-16-16"/>
+                    </g>
+                    <g fill="#60a5fa">
+                        <circle cx="100" cy="22" r="3.5"/>
+                        <circle cx="178" cy="100" r="3.5"/>
+                        <circle cx="100" cy="178" r="3.5"/>
+                        <circle cx="22" cy="100" r="3.5"/>
+                    </g>
+                </svg>
+                <div class="eng-orbit" aria-hidden="true"><span></span></div>
+                <div class="eng-orbit eng-orbit-rev" aria-hidden="true"><span></span></div>
+                <div class="eng-chip" aria-hidden="true">
+                    <div class="eng-cells">
+                        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                    </div>
+                </div>
+            </div>
 
         </div>
 
@@ -385,9 +385,13 @@ class="theme-toggle">
 
     <div class="about-image">
 
-        <img 
-        src="assets/images/profile/about-usmanu.WebP"
-        alt="Usmanu Isa">
+        <img
+            src="assets/images/profile/about-usmanu-scene.webp"
+            width="960"
+            height="540"
+            alt="Usmanu Isa working with an AI assistant"
+            loading="lazy"
+            decoding="async">
 
     </div>
 
@@ -577,7 +581,7 @@ class="theme-toggle">
     <div class="skill-card">
 
         <div class="skill-icon">
-    <i class="bi bi-code-slash"></i>
+    <svg class="icon" aria-hidden="true"><use href="#i-code-slash"></use></svg>
 </div>
 
         <h3>
@@ -600,7 +604,7 @@ class="theme-toggle">
     <div class="skill-card">
 
         <div class="skill-icon">
-    <i class="bi bi-globe2"></i>
+    <svg class="icon" aria-hidden="true"><use href="#i-globe2"></use></svg>
 </div>
 
         <h3>
@@ -626,7 +630,7 @@ class="theme-toggle">
     <div class="skill-card">
 
        <div class="skill-icon">
-    <i class="bi bi-server"></i>
+    <svg class="icon" aria-hidden="true"><use href="#i-server"></use></svg>
 </div>
 
 
@@ -652,7 +656,7 @@ class="theme-toggle">
     <div class="skill-card">
 
         <div class="skill-icon">
-    <i class="bi bi-phone"></i>
+    <svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>
 </div>
 
 
@@ -679,7 +683,7 @@ class="theme-toggle">
 
 
         <div class="skill-icon">
-    <i class="bi bi-database"></i>
+    <svg class="icon" aria-hidden="true"><use href="#i-database"></use></svg>
 </div>
 
 
@@ -706,7 +710,7 @@ class="theme-toggle">
 
 
         <div class="skill-icon">
-    <i class="bi bi-cpu"></i>
+    <svg class="icon" aria-hidden="true"><use href="#i-cpu"></use></svg>
 </div>
 
 
@@ -756,7 +760,7 @@ class="theme-toggle">
 
            <div class="timeline-dot">
 
-    <i class="bi bi-mortarboard-fill"></i>
+    <svg class="icon" aria-hidden="true"><use href="#i-mortarboard-fill"></use></svg>
 
 </div>
 
@@ -790,7 +794,7 @@ class="theme-toggle">
 
            <div class="timeline-dot">
 
-    <i class="bi bi-briefcase-fill"></i>
+    <svg class="icon" aria-hidden="true"><use href="#i-briefcase-fill"></use></svg>
 
 </div>
 
@@ -824,7 +828,7 @@ class="theme-toggle">
 
            <div class="timeline-dot">
 
-    <i class="bi bi-code-square"></i>
+    <svg class="icon" aria-hidden="true"><use href="#i-code-square"></use></svg>
 
 </div>
 
@@ -858,7 +862,7 @@ class="theme-toggle">
 
             <div class="timeline-dot">
 
-    <i class="bi bi-lightbulb-fill"></i>
+    <svg class="icon" aria-hidden="true"><use href="#i-lightbulb-fill"></use></svg>
 
 </div>
 
@@ -913,7 +917,7 @@ class="theme-toggle">
     <div class="service-card">
 
         <div class="service-icon">
-    <i class="bi bi-cup-hot-fill"></i>
+    <svg class="icon" aria-hidden="true"><use href="#i-cup-hot-fill"></use></svg>
 </div>
 
         <h3>Backend & Java Development</h3>
@@ -928,7 +932,7 @@ class="theme-toggle">
     <div class="service-card">
 
         <div class="service-icon">
-    <i class="bi bi-phone-fill"></i>
+    <svg class="icon" aria-hidden="true"><use href="#i-phone-fill"></use></svg>
 </div>
 
         <h3>Android Development</h3>
@@ -943,7 +947,7 @@ class="theme-toggle">
     <div class="service-card">
 
        <div class="service-icon">
-    <i class="bi bi-globe"></i>
+    <svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg>
 </div>
 
         <h3>Web Application Development</h3>
@@ -958,7 +962,7 @@ class="theme-toggle">
     <div class="service-card">
 
         <div class="service-icon">
-    <i class="bi bi-database-fill"></i>
+    <svg class="icon" aria-hidden="true"><use href="#i-database-fill"></use></svg>
 </div>
 
         <h3>Database Solutions</h3>
@@ -973,7 +977,7 @@ class="theme-toggle">
     <div class="service-card">
 
        <div class="service-icon">
-    <i class="bi bi-router-fill"></i>
+    <svg class="icon" aria-hidden="true"><use href="#i-router-fill"></use></svg>
 </div>
 
         <h3>Hardware & Networking</h3>
@@ -988,7 +992,7 @@ class="theme-toggle">
     <div class="service-card">
 
         <div class="service-icon">
-    <i class="bi bi-lightbulb-fill"></i>
+    <svg class="icon" aria-hidden="true"><use href="#i-lightbulb-fill"></use></svg>
 </div>
 
         <h3>Custom Software Systems</h3>
@@ -1024,7 +1028,7 @@ class="theme-toggle">
         <!-- Project 1 -->
         <div class="project-card">
 
-    <img src="assets/images/projects/transitlink.jpg"
+    <img loading="lazy" decoding="async" src="assets/images/projects/transitlink.webp" width="496" height="485"
          alt="TransitLink">
 
     <div class="project-content">
@@ -1072,7 +1076,7 @@ rel="noopener noreferrer"
         <!-- Project 2 -->
         <div class="project-card">
 
-    <img src="assets/images/projects/aibusiness.jpg"
+    <img loading="lazy" decoding="async" src="assets/images/projects/aibusiness.webp" width="573" height="488"
          alt="AI Business Assistant">
 
     <div class="project-content">
@@ -1119,7 +1123,7 @@ rel="noopener noreferrer"
         <!-- Project 3 -->
         <div class="project-card">
 
-    <img src="assets/images/projects/parcel-system.jpg"
+    <img loading="lazy" decoding="async" src="assets/images/projects/parcel-system.webp" width="484" height="488"
          alt="Parcel Management System">
 
     <div class="project-content">
@@ -1168,7 +1172,7 @@ rel="noopener noreferrer"
     <!-- Project 4 -->
 <div class="project-card">
 
-    <img src="assets/images/projects/enterprise-system.jpg"
+    <img loading="lazy" decoding="async" src="assets/images/projects/enterprise-system.webp" width="747" height="457"
          alt="Enterprise Management System">
 
     <div class="project-content">
@@ -1216,7 +1220,7 @@ rel="noopener noreferrer"
 
        <div class="project-card">
 
-    <img src="assets/images/projects/portfolio.jpg"
+    <img loading="lazy" decoding="async" src="assets/images/projects/portfolio.webp" width="800" height="469"
          alt="Personal Portfolio">
 
     <div class="project-content">
@@ -1306,7 +1310,7 @@ rel="noopener noreferrer"
 
             <div class="contact-card">
 
-                <i class="bi bi-envelope-fill"></i>
+                <svg class="icon" aria-hidden="true"><use href="#i-envelope-fill"></use></svg>
 
                 <div>
 
@@ -1324,7 +1328,7 @@ rel="noopener noreferrer"
 
             <div class="contact-card">
 
-                <i class="bi bi-telephone-fill"></i>
+                <svg class="icon" aria-hidden="true"><use href="#i-telephone-fill"></use></svg>
 
                 <div>
 
@@ -1343,7 +1347,7 @@ rel="noopener noreferrer"
 
             <div class="contact-card">
 
-                <i class="bi bi-geo-alt-fill"></i>
+                <svg class="icon" aria-hidden="true"><use href="#i-geo-alt-fill"></use></svg>
 
                 <div>
 
@@ -1392,7 +1396,7 @@ rel="noopener noreferrer"
         <a href="https://github.com/usmanuisa8-prog"
         target="_blank">
 
-            <i class="bi bi-github"></i>
+            <svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>
 
             GitHub
 
@@ -1404,7 +1408,7 @@ rel="noopener noreferrer"
         <a href="https://linkedin.com/in/usmanu-isa"
         target="_blank">
 
-            <i class="bi bi-linkedin"></i>
+            <svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg>
 
             LinkedIn
 
@@ -1416,7 +1420,7 @@ rel="noopener noreferrer"
         <a href="https://wa.me/237650731007"
         target="_blank">
 
-            <i class="bi bi-whatsapp"></i>
+            <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
 
             WhatsApp
 
@@ -1426,7 +1430,7 @@ rel="noopener noreferrer"
 
         <a href="mailto:usmanuisa8@gmail.com">
 
-            <i class="bi bi-envelope"></i>
+            <svg class="icon" aria-hidden="true"><use href="#i-envelope"></use></svg>
 
             Email
 
@@ -1517,7 +1521,7 @@ rel="noopener noreferrer"
 <script type="module" src="assets/js/script.js"></script>
 <button id="backTop">
 
-    <i class="bi bi-arrow-up"></i>
+    <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
 
 </button>
 </body>

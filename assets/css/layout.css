@@ -144,6 +144,23 @@ section {
 }
 
 
+.logo img {
+
+    height: 58px;
+
+    width: auto;
+
+    border-radius: 18px;
+
+    border: 1px solid rgba(212, 175, 55, .55);
+
+    box-shadow: 0 8px 18px rgba(15, 23, 42, .14);
+
+    object-fit: cover;
+
+}
+
+
 .logo-circle {
 
     width: 48px;

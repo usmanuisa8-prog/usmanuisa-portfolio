@@ -292,9 +292,6 @@ if(savedTheme === "dark"){
 
     body.classList.add("dark-mode");
 
-    themeToggle.innerHTML =
-    '<i class="bi bi-sun-fill"></i>';
-
 }
 
 
@@ -324,10 +321,6 @@ themeToggle.addEventListener(
         );
 
 
-        themeToggle.innerHTML =
-        '<i class="bi bi-sun-fill"></i>';
-
-
     }else{
 
 
@@ -335,10 +328,6 @@ themeToggle.addEventListener(
             "theme",
             "light"
         );
-
-
-        themeToggle.innerHTML =
-        '<i class="bi bi-moon-fill"></i>';
 
 
     }
@@ -405,19 +394,17 @@ revealElements.forEach(element=>{
 // ===================================
 
 
-window.addEventListener(
-"load",
-()=>{
+const loader = document.querySelector(".loader");
 
+function hideLoader() {
+    if (loader) loader.classList.add("hide");
+}
 
-const loader =
-document.querySelector(".loader");
-
-
-loader.classList.add("hide");
-
-
-});
+if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", hideLoader);
+} else {
+    hideLoader();
+}
 // ===================================
 // BACK TO TOP
 // ===================================
